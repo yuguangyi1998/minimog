@@ -65,7 +65,7 @@
             "description": "",
             "show_email": true,
             "show_phone": false,
-            "show_socials_link": true,
+            "show_socials_link": false,
             "width": "33%",
             "order_first": false,
             "open_default": false
